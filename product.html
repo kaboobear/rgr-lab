@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terra Vase — Kora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Kora<span>.</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#shop" class="active">Shop</a>
+        <a href="about.html">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a href="#" class="cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 7h12l-1 13H7L6 7z"/>
+          <path d="M9 7a3 3 0 0 1 6 0"/>
+        </svg>
+        <span class="cart-count">2</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumbs">
+      <a href="index.html">Home</a> / <a href="index.html#shop">Shop</a> / Terra Vase
+    </div>
+
+    <section class="product">
+      <div class="card-img product-img c1"></div>
+
+      <div class="product-info">
+        <span class="eyebrow">Stoneware</span>
+        <h1>Terra Vase</h1>
+        <div class="product-price">$48.00</div>
+        <p>A softly rounded vase thrown by hand from local stoneware clay. The warm terracotta glaze pools gently at the rim, so every piece is slightly different. Perfect for dried stems or a single fresh branch.</p>
+
+        <span class="option-label">Color</span>
+        <div class="swatches">
+          <input type="radio" name="color" id="col1" checked>
+          <label for="col1" style="background:#b5643c" title="Terracotta"></label>
+          <input type="radio" name="color" id="col2">
+          <label for="col2" style="background:#2f3a33" title="Moss"></label>
+          <input type="radio" name="color" id="col3">
+          <label for="col3" style="background:#d9c3a5" title="Sand"></label>
+        </div>
+
+        <div class="buy-row">
+          <input type="number" class="qty" value="1" min="1" aria-label="Quantity">
+          <button class="btn" type="button">Add to cart</button>
+        </div>
+
+        <ul class="specs">
+          <li><span>Height</span> 22 cm</li>
+          <li><span>Diameter</span> 12 cm</li>
+          <li><span>Material</span> Stoneware clay</li>
+          <li><span>Care</span> Hand wash only</li>
+          <li><span>Shipping</span> Free over $80</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="logo">Kora<span>.</span></a>
+          <p>Handmade ceramics for everyday rituals.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="index.html#shop">All products</a></li>
+            <li><a href="product.html">Terra Vase</a></li>
+            <li><a href="#">Gift cards</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Kora Studio. All rights reserved.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
